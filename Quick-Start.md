@@ -1,6 +1,8 @@
 首先你需要一个地方集中管理所有的事件类型：
 
-`public class MyEvents{
+`
+    
+    public class MyEvents{
         public static final String EVENT_ONE="EventOne";
         public static final String EVENT_TWO="EventTwo";
     }
@@ -19,7 +21,7 @@
         @OnEvent(threadMode= ThreadMode.MainThread,eventType= MyEvents.EVENT_ONE)
         public void onEventOccur(Object e){
             //e was null,because you post a null above
-            //e was exactly things the post actions passed 
+            //e was exactly things the post actions passed
         }
     }
 
@@ -51,4 +53,5 @@
         public void finishWithError(Exception e) {
             tvTask.setText("Task finished without error:"+e.getMessage());
         }
-    };`
+    };
+`
