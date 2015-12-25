@@ -4,14 +4,13 @@ public class MyEvents{
     public static final String EVENT_ONE="EventOne";
     public static final String EVENT_TWO="EventTwo";
 }
-`
+
 现在生成一个EventBus实例
-`
+
 EventBus eventBus=EventBus.Default.get();//这里使用的是一个单例，推荐使用这种方式
 EventBus eventBus=new EventBus();//也可以直接new一个，但是一个app最好只使用同一个实例
 eventBus.post(null,MyEvents.EVENT_ONE);//post a null object and a string as event type.
-`
-`
+
 public class A{
     public A(){
          eventBus.register(this);//unRegister不是必须的，不会影响内存回收
@@ -23,9 +22,9 @@ public class A{
        //e was exactly things the post actions passed 
     }
 }
-`
+
 Using EventBusTask：
-`
+
  eventBus.executeTaskAsync(task);
  public EventBusTask task =new EventBusTask() {
 
@@ -52,4 +51,5 @@ Using EventBusTask：
         public void finishWithError(Exception e) {
             tvTask.setText("Task finished without error:"+e.getMessage());
         }
-    };`
+    };
+`
