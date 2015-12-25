@@ -1,7 +1,6 @@
 首先你需要一个地方集中管理所有的事件类型：
 
-`
-public class MyEvents{
+`public class MyEvents{
     public static final String EVENT_ONE="EventOne";
     public static final String EVENT_TWO="EventTwo";
 }
@@ -52,5 +51,4 @@ Using EventBusTask：
         public void finishWithError(Exception e) {
             tvTask.setText("Task finished without error:"+e.getMessage());
         }
-    };
-`
+    };`
