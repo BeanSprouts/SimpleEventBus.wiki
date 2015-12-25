@@ -1,4 +1,5 @@
 首先你需要一个地方集中管理所有的事件类型：
+
 `
 public class MyEvents{
     public static final String EVENT_ONE="EventOne";
