@@ -1,3 +1,11 @@
+已经发布到jcenter仓库：
+
+
+`dependencies {`
+`……`
+    `compile 'org.sx.framework:SEventBus:1.0.1'`
+`}`
+
 首先你需要一个地方集中管理所有的事件类型：
 
 `
