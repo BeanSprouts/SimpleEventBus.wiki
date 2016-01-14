@@ -20,6 +20,7 @@
     EventBus eventBus=EventBus.Default.get();//这里使用的是一个单例，推荐使用这种方式
     EventBus eventBus=new EventBus();//也可以直接new一个，但是一个app最好只使用同一个实例
     eventBus.post(null,MyEvents.EVENT_ONE);//post a null object and a string as event type.
+    eventBus.postStick(null,MyEvents.EVENT_TWO);//post a stick event
 
     public class A{
         public A(){
